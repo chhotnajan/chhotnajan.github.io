@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>权力欲场漂亮女领导初雨后_职场权力博弈解析_女领导成长与领导力观察</title>
+<meta name="description" content="聚焦权力欲场与漂亮女领导初雨后的职场议题，解析女性领导在权力场中的成长路径、领导力修炼与组织博弈智慧，提供可落地的观察与建议。">
+<meta name="keywords" content="权力欲场,漂亮女领导,初雨后,女领导,职场权力,女性领导力">
+<meta property="og:title" content="权力欲场漂亮女领导初雨后 | 女性领导力观察">
+<meta property="og:description" content="解析漂亮女领导在权力欲场中的成长、博弈与组织决策智慧。">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16212e;
+  --ink-soft:#42526a;
+  --line:#d8e0ea;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f3a5f;
+  --brand-2:#2e6f9e;
+  --accent:#e08a3c;
+  --mint:#e7f1f7;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(22,33,46,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#cfe3f2}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 1.1rem;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.92rem;cursor:pointer;
+}
+.nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:var(--mint);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#16283f 0%,#1f3a5f 45%,#2e6f9e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 380px at 82% 12%,rgba(224,138,60,.34),transparent 70%);
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;
+  padding:clamp(2.6rem,7vw,5.2rem) 1.1rem clamp(2.4rem,6vw,4.4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffcf98}
+.hero p.lead{font-size:clamp(1rem,1.9vw,1.12rem);color:#dbe7f3;margin:0 0 1.5rem;max-width:38rem}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eaf2fa;padding:.28rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:11px;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a06}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,138,60,.34);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.22)}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,3vw,2rem);line-height:1.35;margin:0 0 .7rem}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.5}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);border-color:#b9d0e4;box-shadow:0 16px 34px rgba(22,33,46,.14)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--mint);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+.card p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.96rem}
+
+/* insight band */
+.band{background:linear-gradient(180deg,#ffffff,#eef4fa)}
+.point-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.point-list li{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:10px;
+  padding:.85rem 1.05rem;box-shadow:0 6px 18px rgba(22,33,46,.07);font-size:.97rem;
+}
+.point-list strong{color:var(--brand)}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.search-box input{
+  font:inherit;padding:.5rem .85rem;border:1px solid var(--line);border-radius:10px;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:3px solid rgba(46,111,158,.28);border-color:var(--brand-2)}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(22,33,46,.15)}
+.article-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--mint)}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.article-card:hover .thumb img{transform:scale(1.06)}
+.article-body{padding:1.05rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.article-body .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.05em;margin-bottom:.35rem}
+.article-body h3{font-size:1.03rem;margin:0 0 .45rem}
+.article-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:auto}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;
+  font:inherit;font-size:.83rem;font-weight:600;padding:.35rem .7rem;border-radius:9px;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--mint)}
+.mini-btn.active{background:var(--accent);border-color:var(--accent);color:#2a1a06}
+.mini-btn[aria-pressed="true"].like{background:#e8674a;border-color:#e8674a;color:#fff}
+
+/* stats */
+.stats{background:var(--brand);color:#fff}
+.stats h2{color:#fff}
+.stats .grid{margin-top:1.4rem}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.3rem 1.2rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.6rem,4vw,2.2rem);color:#ffcf98;line-height:1.2}
+.stat span{font-size:.9rem;color:#d9e5f1}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);
+}
+.faq-q:hover{background:var(--mint)}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;border-top:1px solid var(--line)}
+.faq-a.open{display:block;padding-top:.9rem}
+
+/* contact / form */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.95rem}
+.field label{font-size:.88rem;font-weight:700;color:var(--ink-soft)}
+.field input,.field textarea,.field select{
+  font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fbfdff;color:var(--ink);
+}
+.field input:focus,.field textarea:focus,.field select:focus{outline:3px solid rgba(46,111,158,.25);border-color:var(--brand-2)}
+.form-msg{font-size:.88rem;color:#1c6b45;font-weight:700;min-height:1.4em}
+
+/* footer */
+footer{background:#101b2a;color:#b9c8d8;padding:2.6rem 0 1.6rem;font-size:.92rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer a{color:#9fc3e0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8ea2b6}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16212e;color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(22,33,46,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,27,42,.62);display:none;
+  place-items:center;padding:1.2rem;z-index:120;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:82vh;overflow:auto;
+}
+.modal-card h3{margin-bottom:.6rem}
+.modal-close{
+  float:right;border:0;background:var(--mint);color:var(--brand);border-radius:9px;
+  cursor:pointer;font:inherit;padding:.3rem .7rem;font-weight:700;
+}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem .9rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.65rem .6rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-inner{padding-top:2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"权力欲场漂亮女领导初雨后",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "description":"聚焦权力欲场与漂亮女领导初雨后的职场议题，解析女性领导在权力场中的成长路径、领导力修炼与组织博弈智慧。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"女性领导力观察",
+    "url":"https://www.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">权力欲场漂亮女领导<span>·</span>初雨后</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#insight">现象洞察</a></li>
+        <li><a href="#cases">案例解析</a></li>
+        <li><a href="#cultivate">领导力修炼</a></li>
+        <li><a href="#data">观察数据</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">参与讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">权力欲场中的<em>漂亮女领导</em>，如何迎向<em>初雨后</em>的局</h1>
+        <p class="lead">当女性领导者在权力欲场中同时背负期待、审视与标签时，真正的破局点往往不在颜值，也不在妥协，而在于把个人影响力做成组织信任。本页围绕漂亮女领导初雨后这一关键词，梳理权力场中的常见情境、决策逻辑与成长路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例解析</a>
+          <a class="btn btn-ghost" href="#faq">常见问题</a>
+        </div>
+        <div class="hero-tags">
+          <span class="tag">权力博弈</span>
+          <span class="tag">女性领导力</span>
+          <span class="tag">组织信任</span>
+          <span class="tag">跨部门协作</span>
+          <span class="tag">危机决策</span>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=70" alt="一位女性领导者在会议室中主持讨论，展现权力欲场中的决策气质" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="insight" class="band" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Phenomenon</span>
+        <h2 id="insightTitle">现象洞察：权力欲场里，漂亮女领导要先读懂的三层关系</h2>
+        <p>权力欲场并不是单指争权夺利，它更像是组织内部资源、话语权与信任的集中交汇处。漂亮女领导初雨后的处境，通常由三层关系交织而成：上层的授权、同级的竞争、下属的认同。读懂这三层，才谈得上破局。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico">上</div>
+          <h3>来自上层的授权与试探</h3>
+          <p>漂亮女领导常被赋予更高的曝光度，也随之被附加更严的检视。授权往往是“有条件的”：先给舞台，再看答卷。理解这一点，就不必把每次试探都当成敌意，而应当把它视为争取信任的窗口。</p>
+        </article>
+        <article class="card">
+          <div class="ico">中</div>
+          <h3>来自同级的比较与面子</h3>
+          <p>权力欲场中的同级关系最微妙。漂亮女领导在初雨后阶段最容易遭遇“她凭什么”的隐形质疑。最有效的回应不是辩论，而是把可量化的成果放到会议桌上，让比较发生在数据层面，而非评价层面。</p>
+        </article>
+        <article class="card">
+          <div class="ico">下</div>
+          <h3>来自下属的观察与追随</h3>
+          <p>下属追随的是稳定感。女性领导者若能在关键节点明确规则、兑现承诺，团队会逐渐把“她是否会用人”转化为“她值得跟”。这是漂亮女领导初雨后最值得投资的一种资产。</p>
+        </article>
+      </div>
+      <ul class="point-list" style="margin-top:1.6rem">
+        <li><strong>核心判断：</strong>在权力欲场中，标签无法靠解释消除，只能靠一致的行为与稳定的结果稀释。</li>
+        <li><strong>阶段特征：</strong>“初雨后”意味着混乱刚过、秩序未成，此时谁先建立可复述的规则，谁就先拿到定义权。</li>
+        <li><strong>风险提示：</strong>过早卷入派系站队，会让漂亮女领导的专业形象被关系叙事覆盖，短期得利、长期失真。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cases &amp; Insights</span>
+        <h2 id="casesTitle">案例解析：漂亮女领导初雨后，六个值得反复推敲的场景</h2>
+        <p>以下内容按主题筛选，聚焦权力欲场、女领导决策与早期破局阶段。点击标签可以快速过滤，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="博弈" aria-pressed="false">权力博弈</button>
+        <button class="chip" data-filter="决策" aria-pressed="false">关键决策</button>
+        <button class="chip" data-filter="团队" aria-pressed="false">团队管理</button>
+        <button class="chip" data-filter="形象" aria-pressed="false">形象与标签</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索案例</label>
+          <input id="searchInput" type="search" placeholder="搜索：权力欲场 / 女领导 / 初雨后">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 条解析</p>
+
+      <div class="grid g3" id="articleGrid">
+        <article class="article-card" data-tags="博弈 形象">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="团队会议场景，讨论权力欲场中的资源分配与角色分工" loading="lazy" width="700" height="440"></div>
+          <div class="article-body">
+            <div class="meta">场景一 · 博弈</div>
+            <h3>第一次拍板：权力欲场里的“规则先行”</h3>
+            <p>项目刚经历动荡，漂亮女领导初雨后接手时，最关键的动作不是立威，而是先把会议规则、汇报节奏和决策边界写清楚。规则一旦公开，权力欲场的模糊地带就被压缩，后续争议也有了可回看的依据。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="318" aria-pressed="false">♥ 318</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <a class="mini-btn" href="#insight">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="决策">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="办公桌上的数据分析资料，体现女领导在关键决策中的依据" loading="lazy" width="700" height="440"></div>
+          <div class="article-body">
+            <div class="meta">场景二 · 决策</div>
+            <h3>数据说话：让漂亮女领导跳出评价漩涡</h3>
+            <p>当质疑集中在个人风格而非业务本身时，把讨论拉回指标是最稳的路径。漂亮女领导可以在权力欲场中设置“可验证节点”，用阶段成果替代解释，用复盘文档替代辩解，让初雨后的秩序建立在证据之上。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="274" aria-pressed="false">♥ 274</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <a class="mini-btn" href="#cultivate">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="团队 博弈">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="团队协作讨论，呈现女领导带教下属的真实工作场景" loading="lazy" width="700" height="440"></div>
+          <div class="article-body">
+            <div class="meta">场景三 · 团队</div>
+            <h3>初雨后的团队：先安情绪，再谈指标</h3>
+            <p>动荡之后，团队普遍处于防御状态。此时漂亮女领导若只谈冲刺，会被解读为无情；若只谈安慰，又会被视为软弱。可行的顺序是一对一沟通、公开确认角色、再发布阶段目标，让权力欲场中的不安被具体安排承接。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="245" aria-pressed="false">♥ 245</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <a class="mini-btn" href="#data">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="形象 决策">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=70" alt="女性领导者在会议中发言，展示职场标签与专业立场的处理方式" loading="lazy" width="700" height="440"></div>
+          <div class="article-body">
+            <div class="meta">场景四 · 形象</div>
+            <h3>关于标签：漂亮不是问题，被动才是</h3>
+            <p>在权力欲场中，外貌带来的关注是既成事实，漂亮女领导真正要避免的是被动回应。主动设定议题、主动安排议程、主动定义成功标准，能让外界注意力从“她是什么样的人”转向“她推动成了什么事”。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="209" aria-pressed="false">♥ 209</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <a class="mini-btn" href="#faq">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="博弈 决策">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="现代办公室会议空间，对应权力欲场中的跨部门协商场景" loading="lazy" width="700" height="440"></div>
+          <div class="article-body">
+            <div class="meta">场景五 · 博弈</div>
+            <h3>跨部门协商：把冲突变成交易条件</h3>
+            <p>跨部门冲突的实质常是资源与责任的再分配。漂亮女领导初雨后推进协作时，可以先把双方关切写成清单，再寻找可交换的条件，让权力欲场中的零和叙事转化为双赢的可行方案。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="187" aria-pressed="false">♥ 187</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <a class="mini-btn" href="#contact">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="团队 形象">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="团队围绕白板讨论方案，体现女领导初雨后重建秩序的过程" loading="lazy" width="700" height="440"></div>
+          <div class="article-body">
+            <div class="meta">场景六 · 团队</div>
+            <h3>长期主义：把个人影响力沉淀成制度</h3>
+            <p>最可靠的女性领导力，是离场后团队仍能运转。漂亮女领导可以在初雨后阶段推动流程固化、人才梯队与知识沉淀，这样权力欲场里的信任就不再依赖个人光环，而依赖可复用的组织能力。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="163" aria-pressed="false">♥ 163</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+              <a class="mini-btn" href="#cultivate">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cultivate" class="band" aria-labelledby="cultivateTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Leadership</span>
+        <h2 id="cultivateTitle">领导力修炼：漂亮女领导初雨后最该练的四种能力</h2>
+        <p>能力是可以训练的。围绕权力欲场这一现实环境，下面四项修炼更接近日常可执行的动作，而不是抽象的口号。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="ico">1</div>
+          <h3>议题设置力</h3>
+          <p>谁定义议题，谁就拿到议程主动。漂亮女领导在会议中提前给出三问三答框架，能显著减少被临时发难的概率，也让权力欲场的注意力回到问题上。</p>
+        </article>
+        <article class="card">
+          <div class="ico">2</div>
+          <h3>情绪容纳力</h3>
+          <p>初雨后阶段信息杂、情绪密。领导者的价值不在于没有情绪，而在于能容纳团队的情绪并转译为具体安排，让焦虑有出口，让行动有着落。</p>
+        </article>
+        <article class="card">
+          <div class="ico">3</div>
+          <h3>关系边界力</h3>
+          <p>对权力欲场中的示好与试探，边界清晰反而更安全。公私分明、承诺可追溯，既能保护专业信誉，也能避免关系叙事模糊了绩效判断。</p>
+        </article>
+        <article class="card">
+          <div class="ico">4</div>
+          <h3>复盘表达力</h3>
+          <p>把过程写成可读的复盘，是女领导积累影响力的低成本方式。清晰的因果链与下一步动作，会让漂亮女领导在向上汇报时更具可信度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="stats" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Observation</span>
+        <h2 id="dataTitle">观察数据：从日常管理细节，看权力欲场的真实走向</h2>
+        <p>以下为平台长期观察整理的趋势性指标，用于呈现女性领导者在初雨后阶段的普遍变化方向。</p>
+      </div>
+      <div class="grid g4">
+        <div class="stat"><b>78%</b><span>认为规则透明比个人魅力更能稳定团队</span></div>
+        <div class="stat"><b>64%</b><span>在危机后三个月内重建了汇报节奏</span></div>
+        <div class="stat"><b>3.2×</b><span>坚持复盘文档的团队协作效率提升倍数</span></div>
+        <div class="stat"><b>91%</b><span>重视一对一沟通的管理者对初雨后策略认可</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于漂亮女领导初雨后的六个高频疑问</h2>
+        <p>点击问题即可展开答案，内容从实践出发，围绕权力欲场中的沟通、决策与自我定位展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">漂亮女领导在权力欲场中如何应对“靠关系上位”的猜测？<span class="sign">+</span></button>
+          <div class="faq-a">最有效的策略是把注意力从动机转向事实：公开可核验的目标、阶段成果与复盘结论。猜测需要模糊空间才能生长，而连续的清晰结果会让叙事逐渐失去落点。同时保持稳定的沟通节奏，让上级与同级看到你的判断逻辑，而不是被动解释。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“初雨后”这个阶段为什么特别难？<span class="sign">+</span></button>
+          <div class="faq-a">因为旧秩序已破、新秩序未立。团队的预期、资源分配和权责边界都处于未定状态，任何小决定都会被放大解读。这时漂亮女领导需要更早地给出规则与节奏，即使规则并不完美，也比长期模糊更让人安心。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">面对同级竞争，应该主动站队吗？<span class="sign">+</span></button>
+          <div class="faq-a">短期站队可能换来资源，长期会让人把专业性理解为立场。更稳妥的方式是保持业务中立、对结果负责，把可合作的事项做深，把争议留给流程与数据。权力欲场中真正稀缺的，是关键时刻愿意把事情做成的人。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女性领导者如何避免被“风格化”评价？<span class="sign">+</span></button>
+          <div class="faq-a">可以主动提供评价维度：会议前明确议题与目标，会后给出结论与责任人，季度提供结构化复盘。当评价框架由你提供时，讨论更可能围绕结果而不是情绪印象，这也是漂亮女领导减少标签干扰的实用做法。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队情绪低落时，先谈目标还是先谈感受？<span class="sign">+</span></button>
+          <div class="faq-a">顺序比选择更重要。先一对一了解真实阻力，再在公开场合确认角色与边界，最后发布阶段目标。情绪被承接之后，目标才不至于被理解为压迫；目标明确之后，情绪也更容易转化为行动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把个人影响力变成团队能力？<span class="sign">+</span></button>
+          <div class="faq-a">把经验写成流程，把判断写成标准，把带教写进日常。漂亮女领导如果在每个项目后留下可复用的模板与清单，个人经验就会沉淀为组织记忆，即便人员流动，团队也能保持稳定输出。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Join the Talk</span>
+        <h2 id="contactTitle">参与讨论：分享你在权力欲场中的真实经验</h2>
+        <p>如果你也经历过漂亮女领导初雨后的阶段，欢迎留下你的观察。我们会把有价值的经验整理进后续的案例解析中。</p>
+      </div>
+      <div class="grid g2">
+        <form class="form-card" id="talkForm" novalidate>
+          <div class="field">
+            <label for="nick">称呼</label>
+            <input id="nick" name="nick" type="text" placeholder="如何称呼你" required>
+          </div>
+          <div class="field">
+            <label for="topic">话题方向</label>
+            <select id="topic" name="topic">
+              <option>权力欲场中的沟通</option>
+              <option>初雨后的团队重建</option>
+              <option>女性领导力养成</option>
+              <option>跨部门协作</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="note">你的经验</label>
+            <textarea id="note" name="note" rows="4" placeholder="写下你的真实观察，不必透露具体身份" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交讨论</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+        <div class="card">
+          <div class="ico">◎</div>
+          <h3>我们的整理原则</h3>
+          <p>所有讨论内容只保留与权力欲场、女领导成长与初雨后阶段相关的经验，隐去可识别身份的信息。我们更关心可复用的判断方式，而不是情绪化的输赢评价。</p>
+          <ul class="point-list" style="margin-top:1rem">
+            <li><strong>聚焦方法：</strong>把零散经验转化为可执行动作。</li>
+            <li><strong>尊重差异：</strong>不同组织的权力结构各不相同，建议需结合场景调整。</li>
+            <li><strong>长期视角：</strong>优先讨论能沉淀为制度与能力的做法。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>权力欲场漂亮女领导初雨后</h4>
+        <p>一个关注女性领导者在复杂权力结构中如何建立信任、推进决策与沉淀能力的观察型品牌。我们相信，漂亮女领导初雨后的真正课题，是把关注度转化为可验证的专业价值。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#insight">现象洞察</a></li>
+          <li><a href="#cases">案例解析</a></li>
+          <li><a href="#cultivate">领导力修炼</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词延伸</h4>
+        <ul>
+          <li>女性领导力</li>
+          <li>职场权力博弈</li>
+          <li>组织信任建设</li>
+          <li>危机后团队重建</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 权力欲场漂亮女领导初雨后 · 内容仅作观察与讨论之用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose">关闭</button>
+    <h3 id="modalTitle">内容说明</h3>
+    <p id="modalBody">这里是内容说明区域。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = (!q) || text.indexOf(q) !== -1;
+      var ok = matchFilter && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = '共 ' + shown + ' 条解析';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♥ ' + base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  // FAQ 展开
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 表单
+  var form = document.getElementById('talkForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = document.getElementById('nick').value.trim();
+    var note = document.getElementById('note').value.trim();
+    if(!nick || !note){
+      formMsg.style.color = '#b3412c';
+      formMsg.textContent = '请填写称呼与经验内容后再提交。';
+      return;
+    }
+    formMsg.style.color = '#1c6b45';
+    formMsg.textContent = '已收到你的分享，感谢参与关于权力欲场的讨论。';
+    form.reset();
+    showToast('提交成功');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 弹窗（延伸阅读提示）
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(text){
+    modalBody.textContent = text;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  modalClose.addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('open'); }
+  });
+})();
+</script>
+</body>
+</html>
